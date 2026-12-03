@@ -1,9 +1,27 @@
-# Hello 👋, I'm Vincenzo Ranalli
-### Full Stack Developer
+<h1 align="center">Hi, I’m Vincenzo Ranalli 👋</h1>
+<p align="center"><strong>Full-stack web developer</strong> · Venezuela</p>
 
-## 💻 Tech Stack:
+## About me
 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I build web applications with **PHP and Laravel** on the backend and **Vue, Nuxt, and TypeScript** on the frontend. My work covers REST APIs, web interfaces, and relational databases. I use **Docker** for local development and **Postman** to test API endpoints.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Tech stack
+
+**Backend**  
+![PHP](https://img.shields.io/badge/PHP-7F1D3D?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-7F1D3D?style=flat-square&logo=laravel&logoColor=white)
+
+**Frontend**  
+![Vue.js](https://img.shields.io/badge/Vue.js-155E63?style=flat-square&logo=vuedotjs&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-155E63?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-155E63?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-155E63?style=flat-square&logo=javascript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-155E63?style=flat-square&logo=tailwindcss&logoColor=white) ![Vuetify](https://img.shields.io/badge/Vuetify-155E63?style=flat-square&logo=vuetify&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-155E63?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-155E63?style=flat-square)
+
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-274C77?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-274C77?style=flat-square&logo=postgresql&logoColor=white)
+
+**Tools and platforms**  
+![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-334155?style=flat-square&logo=bun&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-334155?style=flat-square&logo=postman&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square) ![Cisco](https://img.shields.io/badge/Cisco-334155?style=flat-square&logo=cisco&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-334155?style=flat-square&logo=markdown&logoColor=white)
+
+<details>
+<summary>Random dev quote</summary>
+
+![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</details>
